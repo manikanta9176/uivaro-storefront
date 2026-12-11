@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "storefront",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "frameworks": [
     "nextjs",
     "react-vite"
@@ -178,6 +178,11 @@
       "path": "/product/pebble",
       "title": "Pebble",
       "group": "business"
+    },
+    {
+      "path": "/components",
+      "title": "Component reference",
+      "group": "public"
     }
   ],
   "demoDefault": true,

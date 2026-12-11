@@ -46,3 +46,4 @@ Start with AGENTS.md and template.manifest.json. Never place credentials in publ
 - /product/mori: Mori
 - /product/halo: Halo
 - /product/pebble: Pebble
+- /components: Component reference

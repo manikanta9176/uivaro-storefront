@@ -172,6 +172,11 @@
       "path": "/product/pebble",
       "title": "Pebble",
       "group": "business"
+    },
+    {
+      "path": "/components",
+      "title": "Component reference",
+      "group": "public"
     }
   ]
 }
