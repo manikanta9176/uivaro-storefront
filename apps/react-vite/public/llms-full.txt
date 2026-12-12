@@ -1,6 +1,6 @@
 # Storefront
 
-> Storefront is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.
+> An editorial object shop with product filters, detail pages, a persistent shopping bag, and demo checkout.
 
 Mode: public demo; no real account or infrastructure operations
 

@@ -2,7 +2,7 @@
   "id": "storefront",
   "name": "Storefront",
   "tagline": "Good objects. Better everyday",
-  "description": "Storefront is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "description": "An editorial object shop with product filters, detail pages, a persistent shopping bag, and demo checkout.",
   "url": "https://react-vite-o7pr.vercel.app",
   "repository": "https://github.com/manikanta9176/uivaro-storefront",
   "supportUrl": "https://github.com/manikanta9176/uivaro-storefront/issues",

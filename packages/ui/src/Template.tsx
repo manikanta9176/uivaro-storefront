@@ -1,4 +1,5 @@
 "use client";
+import { Choice } from "./components/ui/Choice";
 import { routeHref } from "./shared";
 import { useState } from "react";
 import { Shell, Header, Footer, Icon, Dialog, Story, Reveal, Photo, PageTitle, useRoute, useSaved, ContactForm } from "./shared";
@@ -200,17 +201,17 @@ export default function Storefront({
                     </button>
                   ))}
                 </div>
-                <select
+                <Choice
                   aria-label="Sort products"
                   value={sort}
-                  onChange={(e) => setSort(e.target.value)}
+                  onValueChange={(value) => setSort(value)}
                 >
                   {["Featured", "Price: low to high", "Price: high to low"].map(
                     (s) => (
                       <option key={s}>{s}</option>
                     ),
                   )}
-                </select>
+                </Choice>
               </div>
               {grid(filtered)}
             </section>
